@@ -30,7 +30,7 @@
 * 🎓 **Master of Information Technology (Cybersecurity)** — Kings Own Institute (KOI), Sydney
 * 🏫 **Bachelor of Information Technology (BIT)** — completed
 * 🔐 Focused on **Cybersecurity, Cloud Computing, Networking & AI**
-* ☁️ Currently preparing for **Microsoft Azure Fundamentals (AZ-900)**
+* ☁️ Certified in **Microsoft Azure Fundamentals (AZ-900)**
 * 🏅 Certified in **Google Foundations of Cybersecurity**
 * 💼 Actively seeking an **IT Support / Cybersecurity** role in Sydney
 
